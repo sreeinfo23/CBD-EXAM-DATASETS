@@ -1,0 +1,12 @@
+[
+  {"device_id": "sensor_1", "temperature": 27.5, "timestamp": "2025-08-15T10:00:00Z"},
+  {"device_id": "sensor_2", "temperature": 28.1, "timestamp": "2025-08-15T10:01:00Z"},
+  {"device_id": "sensor_3", "temperature": 26.8, "timestamp": "2025-08-15T10:02:00Z"},
+  {"device_id": "sensor_4", "temperature": 29.3, "timestamp": "2025-08-15T10:03:00Z"},
+  {"device_id": "sensor_5", "temperature": 27.9, "timestamp": "2025-08-15T10:04:00Z"},
+  {"device_id": "sensor_6", "temperature": 28.7, "timestamp": "2025-08-15T10:05:00Z"},
+  {"device_id": "sensor_7", "temperature": 26.5, "timestamp": "2025-08-15T10:06:00Z"},
+  {"device_id": "sensor_8", "temperature": 29.0, "timestamp": "2025-08-15T10:07:00Z"},
+  {"device_id": "sensor_9", "temperature": 27.3, "timestamp": "2025-08-15T10:08:00Z"},
+  {"device_id": "sensor_10", "temperature": 28.4, "timestamp": "2025-08-15T10:09:00Z"}
+]
